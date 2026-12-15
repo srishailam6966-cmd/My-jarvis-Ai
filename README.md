@@ -1,12 +1,12 @@
 # 🤖 JARVIS Voice Assistant - Complete Tutorial Playlist (Parts 1 to 7)
 
-[![License: Custom](https://img.shields.io/badge/License-Tech_GPTx_Attribution-blue.svg)](LICENSE)
+[![License: Custom](https://img.shields.io/badge/License-srishailam_Attribution-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-green.svg)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0.20-purple.svg)](https://kotlinlang.org)
 [![Gradle](https://img.shields.io/badge/Gradle-8.9-brightgreen.svg)](https://gradle.org)
-[![Releases](https://img.shields.io/badge/APK_Releases-Part_1_to_7-orange.svg)](https://github.com/techgptx/Playlist/releases)
+[![Releases](https://img.shields.io/badge/APK_Releases-Part_1_to_7-orange.svg)](https://github.com/srishailam/Playlist/releases)
 
-Welcome to the official source code repository for the **JARVIS Android AI Assistant Series** by **Tech GPTx**!
+Welcome to the official source code repository for the **JARVIS Android AI Assistant Series** by **srishailam**!
 Every part in this playlist is organized into its own self-contained, ready-to-run Android Studio project.
 
 ---
@@ -15,11 +15,11 @@ Every part in this playlist is organized into its own self-contained, ready-to-r
 
 > [!IMPORTANT]
 > **100% Mandatory Shoutout Policy:**
-> If you use this source code, fork this repository, or build any video, tutorial, Reel, Short, livestream, or course based on this project, **you MUST give 100% visible and verbal credit/shoutout to Tech GPTx**.
+> If you use this source code, fork this repository, or build any video, tutorial, Reel, Short, livestream, or course based on this project, **you MUST give 100% visible and verbal credit/shoutout to srishailam**.
 >
-> 1. **In Video Spoken Audio:** Explicit verbal mention: *"Credit to Tech GPTx for the JARVIS AI Android source code / tutorial."*
-> 2. **In Description (Top 3 lines):** *"Original Project by Tech GPTx: https://github.com/techgptx/Playlist"*
-> 3. **On-Screen Display:** Visible watermark or on-screen text crediting **Tech GPTx**.
+> 1. **In Video Spoken Audio:** Explicit verbal mention: *"Credit to srishailam for the JARVIS AI Android source code / tutorial."*
+> 2. **In Description (Top 3 lines):** *"Original Project by srishailam: https://github.com/srishailam/Playlist"*
+> 3. **On-Screen Display:** Visible watermark or on-screen text crediting **srishailam**.
 > 
 > Read the full legal terms in the [LICENSE](LICENSE) file. Removing attribution or failing to provide a shoutout is a direct license violation.
 
@@ -27,17 +27,17 @@ Every part in this playlist is organized into its own self-contained, ready-to-r
 
 ## 📲 Direct APK Downloads (Parts 1 to 7)
 
-Don't want to compile from source right now? Pre-built APKs for Parts 1 to 7 are available in the **[GitHub Releases](https://github.com/techgptx/Playlist/releases)** section:
+Don't want to compile from source right now? Pre-built APKs for Parts 1 to 7 are available in the **[GitHub Releases](https://github.com/srishailam/Playlist/releases)** section:
 
 | Part | Name | Features Highlight | APK Download |
 |---|---|---|---|
-| **Part 1** | JARVIS-Part-1 | Gemini Live Bidi WebSocket, PCM Streaming, 3D Canvas Orb | [Download APK](https://github.com/techgptx/Playlist/releases) |
-| **Part 2** | JARVIS-Part-2 | Vosk Offline Hotword Manager, Foreground Services | [Download APK](https://github.com/techgptx/Playlist/releases) |
-| **Part 3** | JARVIS-Part-3 | Offline Wake Word, Accessibility Engine, Memory Room DB | [Download APK](https://github.com/techgptx/Playlist/releases) |
-| **Part 4** | JARVIS-Part-4 | Ultra Low-Latency Audio Pipeline, Natural Barge-In | [Download APK](https://github.com/techgptx/Playlist/releases) |
-| **Part 5** | JARVIS-Part-5 | WhatsApp & YouTube System Automations, UI Polish | [Download APK](https://github.com/techgptx/Playlist/releases) |
-| **Part 6** | JARVIS-Part-6 | Real-time Live Screen-Sharing Vision & Reasoning | [Download APK](https://github.com/techgptx/Playlist/releases) |
-| **Part 7** | JARVIS-Part-7 | Agentic Workflows, 17 Floating Overlays, Sound FX | [Download APK](https://github.com/techgptx/Playlist/releases) |
+| **Part 1** | JARVIS-Part-1 | Gemini Live Bidi WebSocket, PCM Streaming, 3D Canvas Orb | [Download APK](https://github.com/srishailam/Playlist/releases) |
+| **Part 2** | JARVIS-Part-2 | Vosk Offline Hotword Manager, Foreground Services | [Download APK](https://github.com/srishailam/Playlist/releases) |
+| **Part 3** | JARVIS-Part-3 | Offline Wake Word, Accessibility Engine, Memory Room DB | [Download APK](https://github.com/srishailam/Playlist/releases) |
+| **Part 4** | JARVIS-Part-4 | Ultra Low-Latency Audio Pipeline, Natural Barge-In | [Download APK](https://github.com/srishailam/Playlist/releases) |
+| **Part 5** | JARVIS-Part-5 | WhatsApp & YouTube System Automations, UI Polish | [Download APK](https://github.com/srishailam/Playlist/releases) |
+| **Part 6** | JARVIS-Part-6 | Real-time Live Screen-Sharing Vision & Reasoning | [Download APK](https://github.com/srishailam/Playlist/releases) |
+| **Part 7** | JARVIS-Part-7 | Agentic Workflows, 17 Floating Overlays, Sound FX | [Download APK](https://github.com/srishailam/Playlist/releases) |
 
 ---
 
@@ -49,7 +49,7 @@ Playlist/
 ├── Part 2/    # Offline Vosk Hotword Manager & Standby Background Service
 ├── Part 3/    # Accessibility Engine, Automation Commands & Room Memory DB
 ├── Part 4/    # Low-Latency Audio, Natural Turn-Taking & System Integration
-├── Part 5/    # Advanced Accessibility Controls, YouTube/WhatsApp Automations & UI Polish
+├── Part 5/    # Advanced Accessibility Controls, Instagram/WhatsApp Automations & UI Polish
 ├── Part 6/    # Screen-Sharing Vision, Real-Time Multimodal Reasoning & Bugfixes
 └── Part 7/    # Agentic Workflows, Floating Overlays, Sound FX & Production Ready Engine
 ```
@@ -78,4 +78,4 @@ Playlist/
 - **Safe & Sanitized**: Developer-specific machine paths in `local.properties` removed in favor of clean templates.
 
 Happy coding! Build your own JARVIS! 🎙️⚡  
-*Follow & Subscribe to **Tech GPTx** for more AI & Android tutorials!*
+*Follow & Instagram to **srishailam** for more AI & Android tutorials!*
